@@ -365,15 +365,15 @@
  {
   "category": "资讯",
   "app": "起点读书",
-  "source": "Kelee转换",
-  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E8%B5%B7%E7%82%B9%E8%AF%BB%E4%B9%A6%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Qidian_Ad2.sgmodule",
   "desc": "去开屏和各页广告"
  },
  {
   "category": "音乐",
   "app": "喜马拉雅",
   "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Ximalaya.sgmodule",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/XimalayaAds.sgmodule",
   "desc": "去开屏和各页广告"
  },
  {
@@ -396,27 +396,6 @@
   "source": "Forest",
   "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ChinaMobile.sgmodule",
   "desc": "去除开屏广告、首页弹窗、悬浮按钮、信息流广告、活动弹窗"
- },
- {
-  "category": "餐饮",
-  "app": "全家",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/FamilyMart.sgmodule",
-  "desc": "去开屏和各页广告"
- },
- {
-  "category": "餐饮",
-  "app": "罗森",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Lawson.sgmodule",
-  "desc": "去开屏和各页广告"
- },
- {
-  "category": "餐饮",
-  "app": "美团外卖",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MeituanWaimai.sgmodule",
-  "desc": "去开屏和各页广告"
  },
  {
   "category": "银行",
@@ -445,5 +424,19 @@
   "source": "Forest",
   "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/SuperDeer.sgmodule",
   "desc": "去开屏广告"
+ },
+ {
+  "category": "出行",
+  "app": "曹操出行",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/CaoCaoTravel.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "出行",
+  "app": "去哪儿",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/QunarAds.sgmodule",
+  "desc": "去开屏和各页广告"
  }
 ]
