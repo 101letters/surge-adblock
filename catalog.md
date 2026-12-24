@@ -65,5 +65,3 @@
 | [银行] 兴业生活 | Forest | 兴业生活去广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E9%93%B6%E8%A1%8C-%E5%85%B4%E4%B8%9A%E7%94%9F%E6%B4%BB.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/xysh.sgmodule |
 | [出行] 易捷加油 | Forest | 易捷加油广告拦截 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E5%87%BA%E8%A1%8C-%E6%98%93%E6%8D%B7%E5%8A%A0%E6%B2%B9.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/yj.sgmodule |
 | [工具] 超鹿运动 | Forest | 去开屏广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E5%B7%A5%E5%85%B7-%E8%B6%85%E9%B9%BF%E8%BF%90%E5%8A%A8.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/SuperDeer.sgmodule |
-
-注：星巴克、海底捞、天猫、抖音、麦当劳、大众点评、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源，找到后补入。
