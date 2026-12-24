@@ -1,200 +1,233 @@
 [
-  {
-    "category": "购物",
-    "app": "淘宝",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/Taobao.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "京东",
-    "source": "Hey",
-    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "拼多多",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/PinduoduoNative.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "闲鱼",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/GoofishAds.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "美团",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MeituanAds.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "盒马",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/Freshippo.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "山姆",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/sams.sgmodule"
-  },
-  {
-    "category": "餐饮",
-    "app": "必胜客",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/PizzaHut.sgmodule"
-  },
-  {
-    "category": "餐饮",
-    "app": "肯德基",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/KFC.sgmodule"
-  },
-  {
-    "category": "餐饮",
-    "app": "瑞幸",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/LuckinCoffee.sgmodule"
-  },
-  {
-    "category": "餐饮",
-    "app": "淘宝闪购",
-    "source": "Hey",
-    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TaobaoFlash/TaobaoFlashPure.sgmodule"
-  },
-  {
-    "category": "酒店",
-    "app": "华住",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/HWorld.sgmodule"
-  },
-  {
-    "category": "酒店",
-    "app": "锦江",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/JinJiang.sgmodule"
-  },
-  {
-    "category": "酒店",
-    "app": "希尔顿",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/Hilton.sgmodule"
-  },
-  {
-    "category": "酒店",
-    "app": "亚朵",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/Atour.sgmodule"
-  },
-  {
-    "category": "出行",
-    "app": "高德",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/AmapAds.sgmodule"
-  },
-  {
-    "category": "出行",
-    "app": "滴滴",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Didichuxing.sgmodule"
-  },
-  {
-    "category": "影音",
-    "app": "优酷",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/Youku.sgmodule"
-  },
-  {
-    "category": "影音",
-    "app": "腾讯视频",
-    "source": "Hey",
-    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideoAdBlock.sgmodule"
-  },
-  {
-    "category": "社交",
-    "app": "贴吧",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/Tieba.sgmodule"
-  },
-  {
-    "category": "社交",
-    "app": "知乎",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/Zhihu.sgmodule"
-  },
-  {
-    "category": "社交",
-    "app": "微博",
-    "source": "Hey",
-    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/WeiboPure.sgmodule"
-  },
-  {
-    "category": "社交",
-    "app": "小红书",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/XHS.sgmodule"
-  },
-  {
-    "category": "社交",
-    "app": "猫眼",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/Maoyan.sgmodule"
-  },
-  {
-    "category": "银行",
-    "app": "农行",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ABCSplash.sgmodule"
-  },
-  {
-    "category": "银行",
-    "app": "建行生活",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/CCBLife.sgmodule"
-  },
-  {
-    "category": "银行",
-    "app": "工银e生活",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ICBCLife.sgmodule"
-  },
-  {
-    "category": "通用",
-    "app": "HTTPDNS",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/HTTPDNS.sgmodule"
-  },
-  {
-    "category": "通用",
-    "app": "广告平台",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/AdPlatforms.sgmodule"
-  },
-  {
-    "category": "影音",
-    "app": "哔哩哔哩",
-    "source": "ddgksf2013",
-    "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/bilibili.sgmodule"
-  },
-  {
-    "category": "影音",
-    "app": "快手",
-    "source": "ddgksf2013",
-    "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/kuaishou.sgmodule"
-  },
-  {
-    "category": "影音",
-    "app": "爱奇艺",
-    "source": "ddgksf2013",
-    "url": "https://raw.githubusercontent.com/ddgksf2013/Scripts/master/iqiyi.sgmodule"
-  },
-  {
-    "category": "出行",
-    "app": "12306",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/Module/12306.sgmodule"
-  }
+ {
+  "category": "购物",
+  "app": "淘宝",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E6%B7%98%E5%AE%9D.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "购物",
+  "app": "京东",
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "购物",
+  "app": "拼多多",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/PinduoduoNative.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "购物",
+  "app": "闲鱼",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/GoofishAds.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "购物",
+  "app": "美团",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MeituanAds.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "购物",
+  "app": "盒马",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E7%9B%92%E9%A9%AC.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "购物",
+  "app": "山姆",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/sams.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "餐饮",
+  "app": "必胜客",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E5%BF%85%E8%83%9C%E5%AE%A2.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "餐饮",
+  "app": "肯德基",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E8%82%AF%E5%BE%B7%E5%9F%BA.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "餐饮",
+  "app": "瑞幸",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E7%91%9E%E5%B9%B8.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "餐饮",
+  "app": "淘宝闪购",
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TaobaoFlash/TaobaoFlashPure.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "酒店",
+  "app": "华住",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E5%8D%8E%E4%BD%8F.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "酒店",
+  "app": "锦江",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E9%94%A6%E6%B1%9F.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "酒店",
+  "app": "希尔顿",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E5%B8%8C%E5%B0%94%E9%A1%BF.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "酒店",
+  "app": "亚朵",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E4%BA%9A%E6%9C%B5.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "出行",
+  "app": "高德",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/AmapAds.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "出行",
+  "app": "滴滴",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Didichuxing.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "影音",
+  "app": "腾讯视频",
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideoAdBlock.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "影音",
+  "app": "优酷",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E4%BC%98%E9%85%B7.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "社交",
+  "app": "微博",
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/WeiboPure.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "社交",
+  "app": "小红书",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/XHS.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "社交",
+  "app": "贴吧",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E8%B4%B4%E5%90%A7.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "社交",
+  "app": "知乎",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E7%9F%A5%E4%B9%8E.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "社交",
+  "app": "猫眼",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E7%8C%AB%E7%9C%BC.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "银行",
+  "app": "农行",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ABCSplash.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "银行",
+  "app": "建行生活",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/CCBLife.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "银行",
+  "app": "工银e生活",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ICBCLife.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "通用",
+  "app": "HTTPDNS",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/HTTPDNS.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "通用",
+  "app": "广告平台",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/%E5%B9%BF%E5%91%8A%E5%B9%B3%E5%8F%B0.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "影音",
+  "app": "哔哩哔哩",
+  "source": "ddgksf2013",
+  "url": "https://raw.githubusercontent.com/ddgksf2013/bilibili/main/Bilibili.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "影音",
+  "app": "快手",
+  "source": "ddgksf2013",
+  "url": "https://raw.githubusercontent.com/ddgksf2013/kuaishou/main/Kuaishou.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "影音",
+  "app": "爱奇艺",
+  "source": "ddgksf2013",
+  "url": "https://raw.githubusercontent.com/ddgksf2013/iqiyi/main/Iqiyi.sgmodule",
+  "type": "module"
+ },
+ {
+  "category": "出行",
+  "app": "12306",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu/Surge/main/12306.sgmodule",
+  "type": "module"
+ }
 ]
