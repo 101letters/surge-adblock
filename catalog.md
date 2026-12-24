@@ -64,3 +64,8 @@
 | [工具] 超鹿运动 | Forest | 去开屏广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E5%B7%A5%E5%85%B7-%E8%B6%85%E9%B9%BF%E8%BF%90%E5%8A%A8.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/SuperDeer.sgmodule |
 | [出行] 曹操出行 | Forest | 去开屏和各页广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E5%87%BA%E8%A1%8C-%E6%9B%B9%E6%93%8D%E5%87%BA%E8%A1%8C.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/CaoCaoTravel.sgmodule |
 | [出行] 去哪儿 | Forest | 去开屏和各页广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E5%87%BA%E8%A1%8C-%E5%8E%BB%E5%93%AA%E5%84%BF.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/QunarAds.sgmodule |
+| [餐饮] 麦当劳 | 杏九（Loon 转换） | 只移除开屏广告（2026-12-17 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E9%A4%90%E9%A5%AE-%E9%BA%A6%E5%BD%93%E5%8A%B3.sgmodule | https://raw.githubusercontent.com/xingjiu29/McDonalds/main/McDonalds.plugin |
+| [餐饮] 星巴克 | 杏九（Loon 转换） | 去开屏/弹窗，精简首页与我的页，去点单页横幅（2026-12-17 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E9%A4%90%E9%A5%AE-%E6%98%9F%E5%B7%B4%E5%85%8B.sgmodule | https://raw.githubusercontent.com/xingjiu29/Starbucks/main/Starbucks.plugin |
+| [餐饮] 海底捞 | 杏九（Loon 转换） | 去开屏与首页顶部轮播/广告位、活动弹窗（2026-12-08 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E9%A4%90%E9%A5%AE-%E6%B5%B7%E5%BA%95%E6%8D%9E.sgmodule | https://raw.githubusercontent.com/xingjiu29/Haidilao/main/Haidilao.plugin |
+
+注：天猫、抖音、大众点评、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫/大众点评的 Loon 版带开关参数，自动转换暂不支持），找到后补入。
