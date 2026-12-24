@@ -165,42 +165,42 @@
     "category": "基础",
     "app": "HTTPDNS拦截器",
     "source": "Kelee转换",
-    "type": "loon",
-    "url": "https://raw.githubusercontent.com/deanxizian/converted-modules/main/HTTPDNS%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule"
+    "type": "loon-converted",
+    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/HTTPDNS%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule"
   },
   {
     "category": "基础",
     "app": "广告平台拦截器",
     "source": "Kelee转换",
-    "type": "loon",
-    "url": "https://raw.githubusercontent.com/deanxizian/converted-modules/main/%E5%B9%BF%E5%91%8A%E5%B9%B3%E5%8F%B0%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule"
+    "type": "loon-converted",
+    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%B9%BF%E5%91%8A%E5%B9%B3%E5%8F%B0%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule"
   },
   {
     "category": "视频",
     "app": "哔哩哔哩",
     "source": "Kelee转换",
-    "type": "loon",
-    "url": "https://raw.githubusercontent.com/deanxizian/converted-modules/main/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
+    "type": "loon-converted",
+    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
   },
   {
     "category": "视频",
     "app": "快手",
     "source": "Kelee转换",
-    "type": "loon",
-    "url": "https://raw.githubusercontent.com/deanxizian/converted-modules/main/%E5%BF%AB%E6%89%8B%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
+    "type": "loon-converted",
+    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%BF%AB%E6%89%8B%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
   },
   {
     "category": "视频",
     "app": "爱奇艺",
     "source": "Kelee转换",
-    "type": "loon",
-    "url": "https://raw.githubusercontent.com/deanxizian/converted-modules/main/%E7%88%B1%E5%A5%87%E8%89%BA%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
+    "type": "loon-converted",
+    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E7%88%B1%E5%A5%87%E8%89%BA%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
   },
   {
     "category": "出行",
     "app": "12306",
     "source": "Kelee转换",
-    "type": "loon",
-    "url": "https://raw.githubusercontent.com/deanxizian/converted-modules/main/12306%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
+    "type": "loon-converted",
+    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/12306%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
   }
 ]
