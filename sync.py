@@ -23,7 +23,9 @@ for item in catalog:
     print("OK", name, "->", fname)
 
 # regenerate catalog.md with source and function
-lines = ["# 精选清单（每 App 一个，Surge 显示 [分类] App名）", "", "| Surge 显示名称 | 来源 | 功能 | 上游链接 |", "|---|---|---|---|"]
+from urllib.parse import quote
+lines = ["# 精选清单（每 App 一个，Surge 显示 [分类] App名）", "", "| Surge 显示名称 | 来源 | 功能 | 安装链接（本仓库） | 上游链接 |", "|---|---|---|---|---|"]
 for i in catalog:
-    lines.append(f"| [{i['category']}] {i['app']} | {i['source']} | {i.get('desc','去广告')} | {i['url']} |")
+    install = "https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/" + quote(f"{i['category']}-{i['app']}.sgmodule")
+    lines.append(f"| [{i['category']}] {i['app']} | {i['source']} | {i.get('desc','去广告')} | {install} | {i['url']} |")
 (root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
