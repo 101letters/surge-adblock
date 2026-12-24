@@ -237,48 +237,6 @@
   "desc": "去开屏和各页广告，购票流程请验证"
  },
  {
-  "category": "餐饮",
-  "app": "麦当劳",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MCDAds.sgmodule",
-  "desc": "去开屏和各页广告（2026-12-01 更新）"
- },
- {
-  "category": "购物",
-  "app": "大众点评",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/DianpingAds.sgmodule",
-  "desc": "去开屏和各页广告"
- },
- {
-  "category": "餐饮",
-  "app": "饿了么",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/EleAds.sgmodule",
-  "desc": "去开屏和各页广告"
- },
- {
-  "category": "社交",
-  "app": "豆瓣",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/DoubanAds.sgmodule",
-  "desc": "去开屏和信息流广告"
- },
- {
-  "category": "资讯",
-  "app": "雪球",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/XueqiuAds.sgmodule",
-  "desc": "去开屏和信息流广告"
- },
- {
-  "category": "银行",
-  "app": "中国银行",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/BOC.sgmodule",
-  "desc": "去开屏广告"
- },
- {
   "category": "银行",
   "app": "浦发银行",
   "source": "Forest",
