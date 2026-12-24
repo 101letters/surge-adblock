@@ -372,8 +372,8 @@
  {
   "category": "音乐",
   "app": "喜马拉雅",
-  "source": "Kelee转换",
-  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Ximalaya.sgmodule",
   "desc": "去开屏和各页广告"
  },
  {
@@ -389,5 +389,61 @@
   "source": "Kelee转换",
   "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%BE%97%E7%89%A9%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
   "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "工具",
+  "app": "中国移动",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ChinaMobile.sgmodule",
+  "desc": "去除开屏广告、首页弹窗、悬浮按钮、信息流广告、活动弹窗"
+ },
+ {
+  "category": "餐饮",
+  "app": "全家",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/FamilyMart.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "餐饮",
+  "app": "罗森",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Lawson.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "餐饮",
+  "app": "美团外卖",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MeituanWaimai.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "银行",
+  "app": "京东金融",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/jf.sgmodule",
+  "desc": "京东金融去广告"
+ },
+ {
+  "category": "银行",
+  "app": "兴业生活",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/xysh.sgmodule",
+  "desc": "兴业生活去广告"
+ },
+ {
+  "category": "出行",
+  "app": "易捷加油",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/yj.sgmodule",
+  "desc": "易捷加油广告拦截"
+ },
+ {
+  "category": "工具",
+  "app": "超鹿运动",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/SuperDeer.sgmodule",
+  "desc": "去开屏广告"
  }
 ]
