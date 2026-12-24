@@ -21,3 +21,9 @@ for item in catalog:
     fname = f"{item['category']}-{item['app']}.sgmodule"
     (out / fname).write_text(text, encoding="utf-8")
     print("OK", name, "->", fname)
+
+# regenerate catalog.md with source and function
+lines = ["# 精选清单（每 App 一个，Surge 显示 [分类] App名）", "", "| Surge 显示名称 | 来源 | 功能 | 上游链接 |", "|---|---|---|---|"]
+for i in catalog:
+    lines.append(f"| [{i['category']}] {i['app']} | {i['source']} | {i.get('desc','去广告')} | {i['url']} |")
+(root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")

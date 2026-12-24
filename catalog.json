@@ -1,206 +1,239 @@
 [
-  {
-    "category": "购物",
-    "app": "淘宝",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "京东",
-    "source": "Hey",
-    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "拼多多",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/PinduoduoNative.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "闲鱼",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/GoofishAds.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "美团",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MeituanAds.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "盒马",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/Freshippo/main/Freshippo.sgmodule"
-  },
-  {
-    "category": "购物",
-    "app": "山姆",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/sams.sgmodule"
-  },
-  {
-    "category": "餐饮",
-    "app": "必胜客",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/PizzaHut/main/PizzaHut.sgmodule"
-  },
-  {
-    "category": "餐饮",
-    "app": "肯德基",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.sgmodule"
-  },
-  {
-    "category": "餐饮",
-    "app": "瑞幸",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.sgmodule"
-  },
-  {
-    "category": "餐饮",
-    "app": "淘宝闪购",
-    "source": "Hey",
-    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TaobaoFlash/TaobaoFlashPure.sgmodule"
-  },
-  {
-    "category": "酒店",
-    "app": "华住会",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/H-Would-Group/main/H%20Would%20Group.sgmodule"
-  },
-  {
-    "category": "酒店",
-    "app": "锦江荟",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/Jin-Jiang-Hotels/main/Jin%20Jiang%20Hotels.sgmodule"
-  },
-  {
-    "category": "酒店",
-    "app": "希尔顿",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/Hilton/main/Hilton.sgmodule"
-  },
-  {
-    "category": "酒店",
-    "app": "亚朵",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/Atour/main/Atour.sgmodule"
-  },
-  {
-    "category": "出行",
-    "app": "高德地图",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/AmapAds.sgmodule"
-  },
-  {
-    "category": "出行",
-    "app": "滴滴",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Didichuxing.sgmodule"
-  },
-  {
-    "category": "视频",
-    "app": "腾讯视频",
-    "source": "Hey",
-    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideoAdBlock.sgmodule"
-  },
-  {
-    "category": "视频",
-    "app": "优酷",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.sgmodule"
-  },
-  {
-    "category": "社交",
-    "app": "微博",
-    "source": "Hey",
-    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/WeiboPure.sgmodule"
-  },
-  {
-    "category": "社交",
-    "app": "小红书",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/XHS.sgmodule"
-  },
-  {
-    "category": "社交",
-    "app": "贴吧",
-    "source": "nekosayax",
-    "url": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule"
-  },
-  {
-    "category": "资讯",
-    "app": "知乎",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.sgmodule"
-  },
-  {
-    "category": "资讯",
-    "app": "猫眼",
-    "source": "杏九",
-    "url": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.sgmodule"
-  },
-  {
-    "category": "银行",
-    "app": "农业银行",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ABCSplash.sgmodule"
-  },
-  {
-    "category": "银行",
-    "app": "建行生活",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/CCBLife.sgmodule"
-  },
-  {
-    "category": "银行",
-    "app": "工银e生活",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ICBCLife.sgmodule"
-  },
-  {
-    "category": "基础",
-    "app": "HTTPDNS拦截器",
-    "source": "Kelee转换",
-    "type": "loon-converted",
-    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/HTTPDNS%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule"
-  },
-  {
-    "category": "基础",
-    "app": "广告平台拦截器",
-    "source": "Kelee转换",
-    "type": "loon-converted",
-    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%B9%BF%E5%91%8A%E5%B9%B3%E5%8F%B0%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule"
-  },
-  {
-    "category": "视频",
-    "app": "哔哩哔哩",
-    "source": "Kelee转换",
-    "type": "loon-converted",
-    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
-  },
-  {
-    "category": "视频",
-    "app": "快手",
-    "source": "Kelee转换",
-    "type": "loon-converted",
-    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%BF%AB%E6%89%8B%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
-  },
-  {
-    "category": "视频",
-    "app": "爱奇艺",
-    "source": "Kelee转换",
-    "type": "loon-converted",
-    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E7%88%B1%E5%A5%87%E8%89%BA%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
-  },
-  {
-    "category": "出行",
-    "app": "12306",
-    "source": "Kelee转换",
-    "type": "loon-converted",
-    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/12306%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule"
-  }
+ {
+  "category": "购物",
+  "app": "淘宝",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule",
+  "desc": "去开屏、首页及各页广告与营销弹窗，带开关可保留需要的入口"
+ },
+ {
+  "category": "购物",
+  "app": "京东",
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+  "desc": "去开屏、首页图标和各页广告，京东与京东外卖生效，应用内有去广告设置"
+ },
+ {
+  "category": "购物",
+  "app": "拼多多",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/PinduoduoNative.sgmodule",
+  "desc": "去开屏、弹窗和首页广告"
+ },
+ {
+  "category": "购物",
+  "app": "闲鱼",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/GoofishAds.sgmodule",
+  "desc": "去开屏、弹窗及信息流广告"
+ },
+ {
+  "category": "购物",
+  "app": "美团",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MeituanAds.sgmodule",
+  "desc": "去开屏和各页广告、弹窗"
+ },
+ {
+  "category": "购物",
+  "app": "盒马",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Freshippo/main/Freshippo.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "购物",
+  "app": "山姆",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/sams.sgmodule",
+  "desc": "去开屏和首页广告"
+ },
+ {
+  "category": "餐饮",
+  "app": "必胜客",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/PizzaHut/main/PizzaHut.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "餐饮",
+  "app": "肯德基",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/KFC/main/KFC.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "餐饮",
+  "app": "瑞幸",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/LuckinCoffee/main/LuckinCoffee.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "餐饮",
+  "app": "淘宝闪购",
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TaobaoFlash/TaobaoFlashPure.sgmodule",
+  "desc": "去开屏和各页广告，与淘宝模块注意冲突"
+ },
+ {
+  "category": "酒店",
+  "app": "华住会",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/H-Would-Group/main/H%20Would%20Group.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "酒店",
+  "app": "锦江荟",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Jin-Jiang-Hotels/main/Jin%20Jiang%20Hotels.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "酒店",
+  "app": "希尔顿",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Hilton/main/Hilton.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "酒店",
+  "app": "亚朵",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Atour/main/Atour.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "出行",
+  "app": "高德地图",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/AmapAds.sgmodule",
+  "desc": "去开屏、首页广告与弹窗"
+ },
+ {
+  "category": "出行",
+  "app": "滴滴",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Didichuxing.sgmodule",
+  "desc": "去开屏、首页广告与弹窗"
+ },
+ {
+  "category": "视频",
+  "app": "腾讯视频",
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideoAdBlock.sgmodule",
+  "desc": "去开屏、信息流和播放相关广告，首次需重装 App 清缓存"
+ },
+ {
+  "category": "视频",
+  "app": "优酷",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.sgmodule",
+  "desc": "去开屏和各页广告，带开关"
+ },
+ {
+  "category": "社交",
+  "app": "微博",
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/WeiboPure.sgmodule",
+  "desc": "去开屏、信息流广告和红包弹窗，应用内有去广告设置"
+ },
+ {
+  "category": "社交",
+  "app": "小红书",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/XHS.sgmodule",
+  "desc": "去开屏、信息流广告与弹窗"
+ },
+ {
+  "category": "社交",
+  "app": "贴吧",
+  "source": "nekosayax",
+  "url": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
+  "desc": "去开屏、信息流广告，精简界面"
+ },
+ {
+  "category": "资讯",
+  "app": "知乎",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.sgmodule",
+  "desc": "去开屏、信息流广告与弹窗，带开关"
+ },
+ {
+  "category": "资讯",
+  "app": "猫眼",
+  "source": "杏九",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.sgmodule",
+  "desc": "去开屏、首页广告与弹窗，带开关"
+ },
+ {
+  "category": "银行",
+  "app": "农业银行",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ABCSplash.sgmodule",
+  "desc": "仅过滤开屏/全屏广告图片，保留正常业务图片"
+ },
+ {
+  "category": "银行",
+  "app": "建行生活",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/CCBLife.sgmodule",
+  "desc": "默认仅去开屏，其他页面过滤参数默认关闭"
+ },
+ {
+  "category": "银行",
+  "app": "工银e生活",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ICBCLife.sgmodule",
+  "desc": "学习全屏开屏素材后跳过后续请求"
+ },
+ {
+  "category": "基础",
+  "app": "HTTPDNS拦截器",
+  "source": "Kelee转换",
+  "type": "loon-converted",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/HTTPDNS%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule",
+  "desc": "基础模块：拦截 HTTPDNS，避免广告域名绕过规则，置顶"
+ },
+ {
+  "category": "基础",
+  "app": "广告平台拦截器",
+  "source": "Kelee转换",
+  "type": "loon-converted",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%B9%BF%E5%91%8A%E5%B9%B3%E5%8F%B0%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule",
+  "desc": "基础模块：拦截主流广告平台域名，置顶"
+ },
+ {
+  "category": "视频",
+  "app": "哔哩哔哩",
+  "source": "Kelee转换",
+  "type": "loon-converted",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏、信息流广告，需 MitM-over-HTTP/2"
+ },
+ {
+  "category": "视频",
+  "app": "快手",
+  "source": "Kelee转换",
+  "type": "loon-converted",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%BF%AB%E6%89%8B%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏、信息流广告与弹窗"
+ },
+ {
+  "category": "视频",
+  "app": "爱奇艺",
+  "source": "Kelee转换",
+  "type": "loon-converted",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E7%88%B1%E5%A5%87%E8%89%BA%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏、信息流广告（部分加密广告可能去不掉）"
+ },
+ {
+  "category": "出行",
+  "app": "12306",
+  "source": "Kelee转换",
+  "type": "loon-converted",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/12306%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告，购票流程请验证"
+ }
 ]
