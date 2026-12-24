@@ -64,5 +64,3 @@
 | [工具] 超鹿运动 | Forest | 去开屏广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E5%B7%A5%E5%85%B7-%E8%B6%85%E9%B9%BF%E8%BF%90%E5%8A%A8.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/SuperDeer.sgmodule |
 | [出行] 曹操出行 | Forest | 去开屏和各页广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E5%87%BA%E8%A1%8C-%E6%9B%B9%E6%93%8D%E5%87%BA%E8%A1%8C.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/CaoCaoTravel.sgmodule |
 | [出行] 去哪儿 | Forest | 去开屏和各页广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E5%87%BA%E8%A1%8C-%E5%8E%BB%E5%93%AA%E5%84%BF.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/QunarAds.sgmodule |
-
-注：星巴克、海底捞、天猫、抖音、麦当劳、大众点评、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源，找到后补入。
