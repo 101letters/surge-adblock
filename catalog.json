@@ -294,13 +294,6 @@
  },
  {
   "category": "工具",
-  "app": "中国移动",
-  "source": "Kelee转换",
-  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
-  "desc": "去开屏和营销弹窗"
- },
- {
-  "category": "工具",
   "app": "中国联通",
   "source": "yisaings",
   "url": "https://raw.githubusercontent.com/yisaings/surge/main/10010/10010NoAds.sgmodule",
