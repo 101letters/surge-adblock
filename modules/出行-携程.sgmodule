@@ -1,0 +1,16 @@
+#!name=[出行] 携程
+#!desc=去广告位与上报，预订不动
+#!category=出行
+
+
+[Script]
+携程广告位 = type=http-response,pattern=^https://m\.ctrip\.com/restapi/soa2/[^/]+/json/tripAds,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/ctrip/ctrip-ad.js
+
+
+[URL Rewrite]
+^https://ma-adx\.ctrip\.com _ reject
+^https://ubtlog\.ctrip\.com _ reject
+
+
+[MITM]
+hostname = %APPEND% m.ctrip.com

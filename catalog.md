@@ -66,5 +66,3 @@
 | [音乐] 喜马拉雅 | Kelee转换 | 去开屏和各页广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E9%9F%B3%E4%B9%90-%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85.sgmodule | https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule |
 | [购物] 沃尔玛 | Kelee转换 | 去开屏和各页广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E8%B4%AD%E7%89%A9-%E6%B2%83%E5%B0%94%E7%8E%9B.sgmodule | https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E6%B2%83%E5%B0%94%E7%8E%9B%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule |
 | [购物] 得物 | Kelee转换 | 去开屏和各页广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/%E8%B4%AD%E7%89%A9-%E5%BE%97%E7%89%A9.sgmodule | https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%BE%97%E7%89%A9%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule |
-
-注：星巴克、海底捞、天猫、抖音暂无可用的 Surge 模块来源（杏九只有 Loon 版），找到后补入。
