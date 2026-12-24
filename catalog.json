@@ -237,20 +237,6 @@
   "desc": "去开屏和各页广告，购票流程请验证"
  },
  {
-  "category": "银行",
-  "app": "浦发银行",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/SPDB.sgmodule",
-  "desc": "去开屏广告"
- },
- {
-  "category": "资讯",
-  "app": "简阅",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/jianyue.sgmodule",
-  "desc": "去广告（2026-12-21 更新）"
- },
- {
   "category": "出行",
   "app": "飞猪",
   "source": "Kelee转换",
