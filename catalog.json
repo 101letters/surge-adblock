@@ -9,9 +9,9 @@
  {
   "category": "购物",
   "app": "京东",
-  "source": "Hey",
-  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
-  "desc": "去开屏、首页图标和各页广告，京东与京东外卖生效，应用内有去广告设置"
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/JingdongAds.sgmodule",
+  "desc": "去开屏、首页及各页广告（2026-12-19 更新，四源中最新）"
  },
  {
   "category": "购物",
@@ -23,9 +23,9 @@
  {
   "category": "购物",
   "app": "闲鱼",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/GoofishAds.sgmodule",
-  "desc": "去开屏、弹窗及信息流广告"
+  "source": "Hey",
+  "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xianyu/Xianyu.sgmodule",
+  "desc": "去开屏、全局弹窗、信息流广告及 AI 入口，应用内有去广告设置（2026-12-19 更新，最新）"
  },
  {
   "category": "购物",
@@ -107,16 +107,16 @@
  {
   "category": "出行",
   "app": "高德地图",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/AmapAds.sgmodule",
-  "desc": "去开屏、首页广告与弹窗"
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/gaode/gaode.sgmodule",
+  "desc": "去开屏、首页广告与精简（2026-11 更新，最新）"
  },
  {
   "category": "出行",
   "app": "滴滴",
-  "source": "Forest",
-  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/Didichuxing.sgmodule",
-  "desc": "去开屏、首页广告与弹窗"
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/didi/didi.sgmodule",
+  "desc": "去开屏、首页广告与精简（2026-12-22 更新，最新）"
  },
  {
   "category": "视频",
