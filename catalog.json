@@ -235,5 +235,222 @@
   "type": "loon-converted",
   "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/12306%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
   "desc": "去开屏和各页广告，购票流程请验证"
+ },
+ {
+  "category": "餐饮",
+  "app": "麦当劳",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MCDAds.sgmodule",
+  "desc": "去开屏和各页广告（2026-12-01 更新）"
+ },
+ {
+  "category": "购物",
+  "app": "大众点评",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/DianpingAds.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "餐饮",
+  "app": "饿了么",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/EleAds.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "社交",
+  "app": "豆瓣",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/DoubanAds.sgmodule",
+  "desc": "去开屏和信息流广告"
+ },
+ {
+  "category": "资讯",
+  "app": "雪球",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/XueqiuAds.sgmodule",
+  "desc": "去开屏和信息流广告"
+ },
+ {
+  "category": "银行",
+  "app": "中国银行",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/BOC.sgmodule",
+  "desc": "去开屏广告"
+ },
+ {
+  "category": "银行",
+  "app": "浦发银行",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/SPDB.sgmodule",
+  "desc": "去开屏广告"
+ },
+ {
+  "category": "资讯",
+  "app": "简阅",
+  "source": "Forest",
+  "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/jianyue.sgmodule",
+  "desc": "去广告（2026-12-21 更新）"
+ },
+ {
+  "category": "出行",
+  "app": "飞猪",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E9%A3%9E%E7%8C%AA%E6%97%85%E8%A1%8C%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "票务",
+  "app": "大麦",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%A4%A7%E9%BA%A6%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "出行",
+  "app": "航旅纵横",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/umetrip/umetrip.sgmodule",
+  "desc": "去开屏和精简"
+ },
+ {
+  "category": "出行",
+  "app": "携程",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/ctrip/ctrip.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "出行",
+  "app": "百度地图",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/baidumap/baidumap.sgmodule",
+  "desc": "去开屏和精简"
+ },
+ {
+  "category": "工具",
+  "app": "百度网盘",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/baidupan/baidupan.sgmodule",
+  "desc": "精简去广告"
+ },
+ {
+  "category": "工具",
+  "app": "菜鸟",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E8%8F%9C%E9%B8%9F%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "工具",
+  "app": "顺丰速运",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E9%A1%BA%E4%B8%B0%E9%80%9F%E8%BF%90%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "工具",
+  "app": "中国移动",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和营销弹窗"
+ },
+ {
+  "category": "工具",
+  "app": "中国联通",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/10010/10010NoAds.sgmodule",
+  "desc": "首页和我的页去营销"
+ },
+ {
+  "category": "社交",
+  "app": "酷安",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E9%85%B7%E5%AE%89%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和信息流广告"
+ },
+ {
+  "category": "购物",
+  "app": "什么值得买",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E4%BB%80%E4%B9%88%E5%80%BC%E5%BE%97%E4%B9%B0%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和信息流广告"
+ },
+ {
+  "category": "购物",
+  "app": "慢慢买",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/manmanbuy/manmanbuy.sgmodule",
+  "desc": "去红包弹窗与红包卡"
+ },
+ {
+  "category": "工具",
+  "app": "阿里云盘",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/aliyundrive/aliyundrive.sgmodule",
+  "desc": "精简去广告"
+ },
+ {
+  "category": "工具",
+  "app": "天翼云盘",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/tianyiyunpan/tianyiyunpan.sgmodule",
+  "desc": "精简去广告"
+ },
+ {
+  "category": "工具",
+  "app": "WPS",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/wps/wps.sgmodule",
+  "desc": "去广告"
+ },
+ {
+  "category": "工具",
+  "app": "万年历",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/wannianli/wannianli.sgmodule",
+  "desc": "去广告"
+ },
+ {
+  "category": "音乐",
+  "app": "QQ音乐",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/qqmusic/qqmusic.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "音乐",
+  "app": "网易云音乐",
+  "source": "yisaings",
+  "url": "https://raw.githubusercontent.com/yisaings/surge/main/netease/netease-gateway.sgmodule",
+  "desc": "去开屏和各页广告（2026-12-23 更新）"
+ },
+ {
+  "category": "资讯",
+  "app": "起点读书",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E8%B5%B7%E7%82%B9%E8%AF%BB%E4%B9%A6%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "音乐",
+  "app": "喜马拉雅",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%96%9C%E9%A9%AC%E6%8B%89%E9%9B%85%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "购物",
+  "app": "沃尔玛",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E6%B2%83%E5%B0%94%E7%8E%9B%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告"
+ },
+ {
+  "category": "购物",
+  "app": "得物",
+  "source": "Kelee转换",
+  "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%BE%97%E7%89%A9%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+  "desc": "去开屏和各页广告"
  }
 ]
