@@ -1,3 +1,6 @@
+## 说明
+本仓库为个人自用的 Surge 去广告模块整理索引，模块内容来自上游作者的公开仓库（杏九 xingjiu29、Hey-sayiwanna、ForestofTime、nekosayax、deanxizian/loon_to_surge 等），版权归原作者所有，本仓库不主张任何权利。整理方式为：每个 App 只选一个来源，统一命名为 [分类] App名，每日自动同步上游最新版，来源记录见 catalog.md。仅供个人学习使用，请勿商用；如原作者认为不妥，请联系删除。
+
 # 个人 Surge 去广告模块库（私人使用，请勿公开分发）
 
 - 每个 App 只选一个当前维护最活跃、效果最好的来源，来源记录在 catalog.json / catalog.md。
