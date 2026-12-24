@@ -438,5 +438,29 @@
   "source": "Forest",
   "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/QunarAds.sgmodule",
   "desc": "去开屏和各页广告"
+ },
+ {
+  "app": "麦当劳",
+  "category": "餐饮",
+  "desc": "只移除开屏广告（2026-12-17 更新）",
+  "format": "loon",
+  "source": "杏九（Loon 转换）",
+  "url": "https://raw.githubusercontent.com/xingjiu29/McDonalds/main/McDonalds.plugin"
+ },
+ {
+  "app": "星巴克",
+  "category": "餐饮",
+  "desc": "去开屏/弹窗，精简首页与我的页，去点单页横幅（2026-12-17 更新）",
+  "format": "loon",
+  "source": "杏九（Loon 转换）",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Starbucks/main/Starbucks.plugin"
+ },
+ {
+  "app": "海底捞",
+  "category": "餐饮",
+  "desc": "去开屏与首页顶部轮播/广告位、活动弹窗（2026-12-08 更新）",
+  "format": "loon",
+  "source": "杏九（Loon 转换）",
+  "url": "https://raw.githubusercontent.com/xingjiu29/Haidilao/main/Haidilao.plugin"
  }
 ]
