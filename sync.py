@@ -108,6 +108,22 @@ def main():
     lines += ["", "注：天猫、抖音、大众点评、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫/大众点评的 Loon 版带开关参数，自动转换暂不支持），找到后补入。"]
     (root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
+
+    # 生成一键安装页 index.html（GitHub Pages）
+    import html as _html
+    from urllib.parse import quote as _q
+    _g = {}
+    for i in catalog:
+        _g.setdefault(i['category'], []).append(i)
+    _out = ['<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Surge 去广告一键安装</title><style>body{font-family:-apple-system,sans-serif;margin:16px}h2{margin:24px 0 8px}a{display:inline-block;margin:4px;padding:8px 12px;border:1px solid #ccc;border-radius:8px;text-decoration:none;color:#06c}</style></head><body><h1>Surge 去广告一键安装</h1><p>点按钮跳转 Surge 安装</p>']
+    for _cat, _its in _g.items():
+        _out.append(f"<h2>{_html.escape(_cat)}</h2>")
+        for i in _its:
+            _raw = f"https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/{i['slug']}.sgmodule"
+            _out.append(f'<a href="surge:///install-module?url={_q(_raw, safe="")}">{_html.escape(i["app"])} 去广告</a>')
+    _out.append('</body></html>')
+    (root / "index.html").write_text("\n".join(_out), encoding="utf-8")
+
     if failures:
         print(f"\n{len(failures)} 个上游同步失败: {', '.join(failures)}")
         sys.exit(1)
