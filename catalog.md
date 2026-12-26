@@ -68,5 +68,13 @@
 | 星巴克 去广告 | 杏九（Loon 转换） | 去开屏/弹窗，精简首页与我的页，去点单页横幅（2026-12-17 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-starbucks.sgmodule | https://raw.githubusercontent.com/xingjiu29/Starbucks/main/Starbucks.plugin |
 | 海底捞 去广告 | 杏九（Loon 转换） | 去开屏与首页顶部轮播/广告位、活动弹窗（2026-12-08 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-haidilao.sgmodule | https://raw.githubusercontent.com/xingjiu29/Haidilao/main/Haidilao.plugin |
 | 大众点评 去广告 | 杏九 | 去开屏、精简首页/我的页/搜索页，42个开关可自定义（2026-12-26 新增 Surge 版） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-dianping.sgmodule | https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.sgmodule |
+| 天猫 去广告 | 杏九（Loon 转换） | 去开屏弹窗、精简首页/我的页/搜索页，9个开关参数 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/shopping-tmall.sgmodule | https://raw.githubusercontent.com/xingjiu29/Tmall/main/Tmall.plugin |
+| 腾讯体育 去广告 | Hey-sayiwanna | 去开屏、信息流、赛事横幅与会员弹窗（首次需重装App清缓存） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/video-tencent-sports.sgmodule | https://raw.githubusercontent.com/Hey-sayiwanna/TencentSports-Surge/main/TencentSportsAdBlock.sgmodule |
+| 创维智慧云 去广告 | yisaings | 创维智慧云精简去广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-skyworth.sgmodule | https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/skyworth/skyworth.sgmodule |
+| 联通云盘 去广告 | yisaings | 联通云盘精简去广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-woyunpan.sgmodule | https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/woyunpan/woyunpan.sgmodule |
+| 小度 去广告 | yisaings | 小度精简去广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-xiaodu.sgmodule | https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/xiaodu/xiaodu.sgmodule |
+| 小米音箱 去广告 | yisaings | 小米音箱去广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-xiaomi-speaker.sgmodule | https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/xiaomispeaker/xiaomispeaker.sgmodule |
+| 萤石云视频 去广告 | yisaings | 萤石云视频精简去广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-ezviz.sgmodule | https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun.sgmodule |
+| 渝畅行 去广告 | yisaings | 渝畅行精简去广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/travel-yuchangxing.sgmodule | https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yuchangxing/yuchangxing.sgmodule |
 
-注：天猫、抖音、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫的 Loon 版带开关参数，自动转换暂不支持），找到后补入。
+注：抖音、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源，找到后补入。

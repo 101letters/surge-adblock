@@ -1,0 +1,16 @@
+#!name=联通云盘 去广告
+#!desc=去开屏、会员横幅与营销行，文件功能不动
+#!category=工具
+[Script]
+联通云盘开屏 = type=http-response,pattern=^https://s\.pan\.wo\.cn/(api/bff|wohome/open/v1)/resource/query/open-screen/app,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/woyunpan/woyunpan-ad.js
+联通云盘首页 = type=http-response,pattern=^https://s\.pan\.wo\.cn/api/bff/homePage,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/woyunpan/woyunpan-ad.js
+联通云盘我的页 = type=http-response,pattern=^https://s\.pan\.wo\.cn/api/bff/resource/query/mine-resource/app,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/woyunpan/woyunpan-ad.js
+联通云盘会员服务包 = type=http-response,pattern=^https://s\.pan\.wo\.cn/api/bff/member/info/card/service/package,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/woyunpan/woyunpan-ad.js
+联通云盘工具箱 = type=http-response,pattern=^https://s\.pan\.wo\.cn/api/bff/app/home/toolboxs,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/woyunpan/woyunpan-ad.js
+联通云盘弹窗 = type=http-response,pattern=^https://s\.pan\.wo\.cn/api/bff/resource/query/popupAndFlow,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/woyunpan/woyunpan-ad.js
+联通云盘发现页 = type=http-response,pattern=^https://s\.pan\.wo\.cn/api/bff/discovery/page/tab/list,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/woyunpan/woyunpan-ad.js
+联通云盘会员权益 = type=http-response,pattern=^https://s\.pan\.wo\.cn/api/bff/membershipBenefit/V2/displayMembershipBenefit,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/woyunpan/woyunpan-ad.js
+[URL Rewrite]
+^https://api\.mixpanel\.com/ _ reject
+[MITM]
+hostname = %APPEND% s.pan.wo.cn, api.mixpanel.com

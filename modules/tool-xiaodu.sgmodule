@@ -1,0 +1,13 @@
+#!name=小度 去广告
+#!desc=首页只留回家看看与通话，去商城与会员推广
+#!category=工具
+[Script]
+小度首页 = type=http-response,pattern=^https://xiaodu\.baidu\.com/xiaoduapp/v3/module/index$,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/xiaodu/xiaodu-ad.js
+小度开屏 = type=http-response,pattern=^https://xiaodu\.baidu\.com/xiaoduapp/v1/index/index/flashScreen$,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/xiaodu/xiaodu-ad.js
+小度客户端配置 = type=http-response,pattern=^https://xiaodu\.baidu\.com/xiaoduapp/v1/client/getDidpConf,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/xiaodu/xiaodu-ad.js
+小度资源广场 = type=http-response,pattern=^https://xiaodu\.baidu\.com/xiaoduapp/v3/square/getResourceTab,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/xiaodu/xiaodu-ad.js
+小度音乐列表 = type=http-response,pattern=^https://xiaodu\.baidu\.com/xiaoduapp/v3/module/getList,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/xiaodu/xiaodu-ad.js
+小度消息中心 = type=http-response,pattern=^https://xiaodu\.baidu\.com/device_service/v1/getAppMsgList,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/xiaodu/xiaodu-ad.js
+小度网关 = type=http-response,pattern=^https://xiaodu\.baidu\.com/appserver/gateway/app/v1$,requires-body=true,script-path=https://raw.githubusercontent.com/yisaings/surge/main/xiaodu/xiaodu-ad.js
+[MITM]
+hostname = %APPEND% xiaodu.baidu.com

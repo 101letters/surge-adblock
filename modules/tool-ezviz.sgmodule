@@ -1,0 +1,20 @@
+#!name=萤石云视频 去广告
+#!desc=清空营销与商城内容，我的页只留三项
+#!category=工具
+[Script]
+EZVIZ清缓存社区 = type=http-request,pattern=^https://api\.ys7\.com/v3/videoclips/community/(banner|tab|position),script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js
+EZVIZ清缓存首页配置 = type=http-request,pattern=^https://api\.ys7\.com/v3/devices/homepage/basic,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js
+EZVIZ清缓存商城 = type=http-request,pattern=^https://m\.ys7\.com/default/(index-waterfall-tab-list|rn-index),script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js
+EZVIZ服务专区整卡清空 = type=http-response,pattern=^https://api\.ys7\.com/v3/entrance/vas/service/info,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ云盘汇总置空 = type=http-response,pattern=^https://api\.ys7\.com/v3/clouds/cloudspace/spaceInfo,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ服务入口清空 = type=http-response,pattern=^https://api\.ys7\.com/v3/config/service/entrance/component/info,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ对话清空 = type=http-response,pattern=^https://api\.ys7\.com/v3/intelligent-bot/bot/,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ家庭会话清空 = type=http-response,pattern=^https://api\.ys7\.com/v3/terminal/communication/im/chat/page,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ消息汇总清空 = type=http-response,pattern=^https://api\.ys7\.com/v3/unifiedmsg/,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ对话横幅清空 = type=http-response,pattern=^https://api\.ys7\.com/api/ads/v2,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ商城瀑布流清空 = type=http-response,pattern=^https://m\.ys7\.com/default/index-waterfall-tab-list,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ商城页空白 = type=http-response,pattern=^https://m\.ys7\.com/default/rn-index,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ社区清空 = type=http-response,pattern=^https://api\.ys7\.com/v3/videoclips/community/,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+EZVIZ我的界面精简 = type=http-response,pattern=^https://api\.ys7\.com/v3/valueadded/operation/config/master/station,script-path=https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun-ad.js,requires-body=true
+[MITM]
+hostname = %APPEND% api.ys7.com, m.ys7.com
