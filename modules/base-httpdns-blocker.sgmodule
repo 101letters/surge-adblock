@@ -1,4 +1,4 @@
-#!name=[基础] HTTPDNS拦截器 去广告
+#!name=HTTPDNS拦截器 去广告
 #!desc=此插件是所有去广告插件的依赖，拦截常见的HTTPDNS服务，以确保这些请求都能够在Loon的DNS框架下工作。
 #!author=可莉🅥, VirgilClyne[https://github.com/VirgilClyne]
 #!icon=https://hub.kelee.one/icons/other/HTTPDNS.png

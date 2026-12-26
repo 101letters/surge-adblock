@@ -1,4 +1,4 @@
-#!name=[出行] 去哪儿 去广告
+#!name=去哪儿 去广告
 #!desc=拦截去哪儿开屏配置、预加载和开屏广告代理请求。v1
 #!author=ForestofTime, fmz200
 #!category=出行

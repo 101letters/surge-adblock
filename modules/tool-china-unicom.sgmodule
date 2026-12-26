@@ -1,4 +1,4 @@
-#!name=[工具] 中国联通 去广告
+#!name=中国联通 去广告
 #!desc=首页、我的页去营销，商城、权益空白
 #!category=工具
 #!arguments=home:true,mine:true,mall:true,search:true,popup:true,nav:true

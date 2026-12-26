@@ -1,4 +1,4 @@
-#!name=[出行] 百度地图 去广告
+#!name=百度地图 去广告
 #!desc=去营销区与我的页营销卡
 #!category=出行
 #!arguments=home:true,mine:true,feed:true,popup:true
