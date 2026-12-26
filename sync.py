@@ -73,6 +73,10 @@ def convert_loon(text, item):
 
 def main():
     out = root / "modules"; out.mkdir(exist_ok=True)
+    keep = {f"{i['slug']}.sgmodule" for i in json.loads((root / "catalog.json").read_text(encoding="utf-8"))}
+    for old in out.glob("*.sgmodule"):
+        if old.name not in keep:
+            old.unlink()
     catalog = json.loads((root / "catalog.json").read_text(encoding="utf-8"))
     failures = []
     for item in catalog:
@@ -92,14 +96,14 @@ def main():
                 text = re.sub(r"^#!category=.*$", f"#!category={item['category']}", text, count=1, flags=re.M)
             else:
                 text = text.replace(f"#!name={name}", f"#!name={name}\n#!category={item['category']}", 1)
-        fname = f"{item['category']}-{item['app']}.sgmodule"
+        fname = f"{item['slug']}.sgmodule"
         (out / fname).write_text(text, encoding="utf-8")
         print("OK", name, "->", fname)
 
     lines = ["# 精选清单（每 App 一个，Surge 显示 [分类] App名）", "",
              "| Surge 显示名称 | 来源 | 功能 | 安装链接（本仓库） | 上游链接 |", "|---|---|---|---|---|"]
     for i in catalog:
-        install = "https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/" + quote(f"{i['category']}-{i['app']}.sgmodule")
+        install = "https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/" + i["slug"] + ".sgmodule"
         lines.append(f"| [{i['category']}] {i['app']} | {i['source']} | {i.get('desc','去广告')} | {install} | {i['url']} |")
     lines += ["", "注：天猫、抖音、大众点评、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫/大众点评的 Loon 版带开关参数，自动转换暂不支持），找到后补入。"]
     (root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
