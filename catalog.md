@@ -67,5 +67,6 @@
 | 麦当劳 去广告 | 杏九（Loon 转换） | 只移除开屏广告（2026-12-17 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-mcdonalds.sgmodule | https://raw.githubusercontent.com/xingjiu29/McDonalds/main/McDonalds.plugin |
 | 星巴克 去广告 | 杏九（Loon 转换） | 去开屏/弹窗，精简首页与我的页，去点单页横幅（2026-12-17 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-starbucks.sgmodule | https://raw.githubusercontent.com/xingjiu29/Starbucks/main/Starbucks.plugin |
 | 海底捞 去广告 | 杏九（Loon 转换） | 去开屏与首页顶部轮播/广告位、活动弹窗（2026-12-08 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-haidilao.sgmodule | https://raw.githubusercontent.com/xingjiu29/Haidilao/main/Haidilao.plugin |
+| 大众点评 去广告 | 杏九 | 去开屏、精简首页/我的页/搜索页，42个开关可自定义（2026-12-26 新增 Surge 版） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-dianping.sgmodule | https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.sgmodule |
 
-注：天猫、抖音、大众点评、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫/大众点评的 Loon 版带开关参数，自动转换暂不支持），找到后补入。
+注：天猫、抖音、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫的 Loon 版带开关参数，自动转换暂不支持），找到后补入。
