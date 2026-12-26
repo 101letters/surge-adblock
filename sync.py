@@ -56,7 +56,7 @@ def convert_loon(text, item):
         scripts.append(f"{tag} = " + ", ".join(parts))
     if not scripts:
         raise ValueError("Loon 插件里没有可转换的 Script")
-    out = [f"#!name=[{item['category']}] {item['app']} 去广告",
+    out = [f"#!name={item['app']} 去广告",
            f"#!category={item['category']}",
            f"#!desc={item.get('desc', '去广告')}（由 Loon 插件自动转换）", ""]
     if sections.get("rule"):
@@ -80,7 +80,7 @@ def main():
     catalog = json.loads((root / "catalog.json").read_text(encoding="utf-8"))
     failures = []
     for item in catalog:
-        name = f"[{item['category']}] {item['app']} 去广告"
+        name = f"{item['app']} 去广告"
         try:
             text = urllib.request.urlopen(item["url"], timeout=30).read().decode("utf-8", "ignore")
             if item.get("format") == "loon":
@@ -104,7 +104,7 @@ def main():
              "| Surge 显示名称 | 来源 | 功能 | 安装链接（本仓库） | 上游链接 |", "|---|---|---|---|---|"]
     for i in catalog:
         install = "https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/" + i["slug"] + ".sgmodule"
-        lines.append(f"| [{i['category']}] {i['app']} | {i['source']} | {i.get('desc','去广告')} | {install} | {i['url']} |")
+        lines.append(f"| {i['app']} 去广告 | {i['source']} | {i.get('desc','去广告')} | {install} | {i['url']} |")
     lines += ["", "注：天猫、抖音、大众点评、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫/大众点评的 Loon 版带开关参数，自动转换暂不支持），找到后补入。"]
     (root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
