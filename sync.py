@@ -56,7 +56,7 @@ def convert_loon(text, item):
         scripts.append(f"{tag} = " + ", ".join(parts))
     if not scripts:
         raise ValueError("Loon 插件里没有可转换的 Script")
-    out = [f"#!name=[{item['category']}] {item['app']}",
+    out = [f"#!name=[{item['category']}] {item['app']} 去广告",
            f"#!category={item['category']}",
            f"#!desc={item.get('desc', '去广告')}（由 Loon 插件自动转换）", ""]
     if sections.get("rule"):
@@ -80,7 +80,7 @@ def main():
     catalog = json.loads((root / "catalog.json").read_text(encoding="utf-8"))
     failures = []
     for item in catalog:
-        name = f"[{item['category']}] {item['app']}"
+        name = f"[{item['category']}] {item['app']} 去广告"
         try:
             text = urllib.request.urlopen(item["url"], timeout=30).read().decode("utf-8", "ignore")
             if item.get("format") == "loon":
