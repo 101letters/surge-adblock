@@ -527,5 +527,13 @@
     "source": "杏九（Loon 转换）",
     "url": "https://raw.githubusercontent.com/xingjiu29/Haidilao/main/Haidilao.plugin",
     "slug": "dining-haidilao"
+  },
+  {
+    "category": "餐饮",
+    "app": "大众点评",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.sgmodule",
+    "desc": "去开屏、精简首页/我的页/搜索页，42个开关可自定义（2026-12-26 新增 Surge 版）",
+    "slug": "dining-dianping"
   }
 ]

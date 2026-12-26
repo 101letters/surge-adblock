@@ -105,7 +105,7 @@ def main():
     for i in catalog:
         install = "https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/" + i["slug"] + ".sgmodule"
         lines.append(f"| {i['app']} 去广告 | {i['source']} | {i.get('desc','去广告')} | {install} | {i['url']} |")
-    lines += ["", "注：天猫、抖音、大众点评、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫/大众点评的 Loon 版带开关参数，自动转换暂不支持），找到后补入。"]
+    lines += ["", "注：天猫、抖音、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫的 Loon 版带开关参数，自动转换暂不支持），找到后补入。"]
     (root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
