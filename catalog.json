@@ -535,5 +535,70 @@
     "url": "https://raw.githubusercontent.com/xingjiu29/Dianping/main/Dianping.sgmodule",
     "desc": "去开屏、精简首页/我的页/搜索页，42个开关可自定义（2026-12-26 新增 Surge 版）",
     "slug": "dining-dianping"
+  },
+  {
+    "category": "购物",
+    "app": "天猫",
+    "source": "杏九（Loon 转换）",
+    "url": "https://raw.githubusercontent.com/xingjiu29/Tmall/main/Tmall.plugin",
+    "desc": "去开屏弹窗、精简首页/我的页/搜索页，9个开关参数",
+    "slug": "shopping-tmall",
+    "format": "loon"
+  },
+  {
+    "category": "视频",
+    "app": "腾讯体育",
+    "source": "Hey-sayiwanna",
+    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/TencentSports-Surge/main/TencentSportsAdBlock.sgmodule",
+    "desc": "去开屏、信息流、赛事横幅与会员弹窗（首次需重装App清缓存）",
+    "slug": "video-tencent-sports"
+  },
+  {
+    "category": "工具",
+    "app": "创维智慧云",
+    "source": "yisaings",
+    "url": "https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/skyworth/skyworth.sgmodule",
+    "desc": "创维智慧云精简去广告",
+    "slug": "tool-skyworth"
+  },
+  {
+    "category": "工具",
+    "app": "联通云盘",
+    "source": "yisaings",
+    "url": "https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/woyunpan/woyunpan.sgmodule",
+    "desc": "联通云盘精简去广告",
+    "slug": "tool-woyunpan"
+  },
+  {
+    "category": "工具",
+    "app": "小度",
+    "source": "yisaings",
+    "url": "https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/xiaodu/xiaodu.sgmodule",
+    "desc": "小度精简去广告",
+    "slug": "tool-xiaodu"
+  },
+  {
+    "category": "工具",
+    "app": "小米音箱",
+    "source": "yisaings",
+    "url": "https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/xiaomispeaker/xiaomispeaker.sgmodule",
+    "desc": "小米音箱去广告",
+    "slug": "tool-xiaomi-speaker"
+  },
+  {
+    "category": "工具",
+    "app": "萤石云视频",
+    "source": "yisaings",
+    "url": "https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yingshiyun/yingshiyun.sgmodule",
+    "desc": "萤石云视频精简去广告",
+    "slug": "tool-ezviz"
+  },
+  {
+    "category": "出行",
+    "app": "渝畅行",
+    "source": "yisaings",
+    "url": "https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yuchangxing/yuchangxing.sgmodule",
+    "desc": "渝畅行精简去广告",
+    "slug": "travel-yuchangxing"
   }
 ]

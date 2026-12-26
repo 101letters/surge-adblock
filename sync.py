@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """个人使用：拉取上游模块，统一命名/分类后写入 modules/。脚本地址保持指向上游。
 catalog 条目可带 "format": "loon"，此时把 Loon 插件转成 Surge 模块
-（仅支持无开关参数的 [Script]/[Rule]/[MitM] 型插件，如杏九的麦当劳/星巴克/海底捞；
-带 [Argument]/[Rewrite] 的会报错并让 Actions 变红，不会静默生成坏模块）。"""
+（支持 [Argument] switch 参数转 Surge #!arguments、[Rewrite] header/reject 类、
+[Script]/[Rule]/[MitM]；不支持的段落会报错让 Actions 变红，不会静默生成坏模块）。"""
 import json, re, sys, urllib.request, pathlib
 from urllib.parse import quote
 
 root = pathlib.Path(__file__).parent
 
 def convert_loon(text, item):
-    """Loon .plugin -> Surge .sgmodule（无 argument 的脚本型插件）。"""
+    """Loon .plugin -> Surge .sgmodule。
+    支持 [Argument] switch 参数（转 #!arguments + argument="k={{{k}}}..."，
+    脚本需能解析 k=v 字符串，杏九的脚本可以）、[Rewrite] 的
+    header-replace/header-del/reject/reject-dict、[Rule]/[Script]/[MitM]。"""
     sections, current = {}, None
     for raw in text.splitlines():
         line = raw.strip()
@@ -19,10 +22,38 @@ def convert_loon(text, item):
             sections.setdefault(current, [])
         elif current and line and not line.startswith("#"):
             sections[current].append(line)
-    unsupported = [s for s in sections if s not in ("script", "rule", "mitm")]
+    unsupported = [s for s in sections if s not in ("script", "rule", "mitm", "argument", "rewrite")]
     if unsupported:
         raise ValueError(f"不支持转换的段落: {unsupported}")
-    # [Script] 行可能折行：以 http-request/http-response 开头为新条目，其余拼到上一条
+    # [Argument] key = switch,default,tag=...,desc=...
+    args = []
+    for line in sections.get("argument", []):
+        m = re.match(r"^(\w+)\s*=\s*switch\s*,\s*(true|false)", line)
+        if not m:
+            raise ValueError(f"不支持的 Argument 行: {line[:80]}")
+        args.append((m.group(1), m.group(2)))
+    # [Rewrite]
+    url_rewrites, header_rewrites, map_local = [], [], []
+    for line in sections.get("rewrite", []):
+        m = re.match(r"^(\S+)\s+header-replace\s+(\S+)\s+(.+)$", line)
+        if m:
+            header_rewrites.append(f"http-request {m.group(1)} header-replace {m.group(2)} {m.group(3)}")
+            continue
+        m = re.match(r"^(\S+)\s+header-del\s+(.+)$", line)
+        if m:
+            for h in m.group(2).split():
+                header_rewrites.append(f"http-request {m.group(1)} header-del {h}")
+            continue
+        m = re.match(r"^(\S+)\s+reject-dict$", line)
+        if m:
+            map_local.append(f'{m.group(1)} data-type=text data="{{}}" status-code=200 header="Content-Type: application/json"')
+            continue
+        m = re.match(r"^(\S+)\s+(reject|reject-200|reject-img)$", line)
+        if m:
+            url_rewrites.append(f"{m.group(1)} - reject")
+            continue
+        raise ValueError(f"不支持的 Rewrite 行: {line[:80]}")
+    # [Script]
     entries = []
     for line in sections.get("script", []):
         if re.match(r"^http-(request|response)\s", line):
@@ -35,8 +66,6 @@ def convert_loon(text, item):
         if not m:
             raise ValueError(f"无法解析 Script 行: {e[:80]}")
         typ, pattern, rest = m.groups()
-        if "argument" in rest:
-            raise ValueError("带 argument 开关的插件暂不支持自动转换")
         def param(key):
             mm = re.search(rf"{key}\s*=\s*([^,]+)", rest)
             return mm.group(1).strip() if mm else None
@@ -52,16 +81,36 @@ def convert_loon(text, item):
             parts.append(f"binary-body-mode={1 if bb.lower() == 'true' else 0}")
         if param("timeout"):
             parts.append(f"timeout={param('timeout')}")
+        am = re.search(r"argument\s*=\s*\[([^\]]*)\]", rest)
+        if am:
+            keys = re.findall(r"\{(\w+)\}", am.group(1))
+            if not keys:
+                raise ValueError(f"无法解析 argument: {e[:80]}")
+            kv = "&".join(f"{k}={{{{{{{k}}}}}}}" for k in keys)
+            parts.append(f'argument="{kv}"')
+        elif "argument" in rest:
+            raise ValueError("不支持的 argument 格式")
         parts.append(f"script-path={path}")
         scripts.append(f"{tag} = " + ", ".join(parts))
-    if not scripts:
-        raise ValueError("Loon 插件里没有可转换的 Script")
+    if not scripts and not url_rewrites and not map_local:
+        raise ValueError("Loon 插件里没有可转换的内容")
     out = [f"#!name={item['app']} 去广告",
            f"#!category={item['category']}",
-           f"#!desc={item.get('desc', '去广告')}（由 Loon 插件自动转换）", ""]
+           f"#!desc={item.get('desc', '去广告')}（由 Loon 插件自动转换）"]
+    if args:
+        out.append("#!arguments=" + ",".join(f"{k}:{v}" for k, v in args))
+        out.append("#!arguments-desc=true=开启该项隐藏/精简，false=关闭恢复；改完保存生效")
+    out.append("")
     if sections.get("rule"):
         out += ["[Rule]"] + sections["rule"] + [""]
-    out += ["[Script]"] + scripts + [""]
+    if url_rewrites:
+        out += ["[URL Rewrite]"] + url_rewrites + [""]
+    if header_rewrites:
+        out += ["[Header Rewrite]"] + header_rewrites + [""]
+    if map_local:
+        out += ["[Map Local]"] + map_local + [""]
+    if scripts:
+        out += ["[Script]"] + scripts + [""]
     hosts = []
     for line in sections.get("mitm", []):
         m = re.match(r"^hostname\s*=\s*(.+)$", line)
@@ -105,7 +154,7 @@ def main():
     for i in catalog:
         install = "https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/" + i["slug"] + ".sgmodule"
         lines.append(f"| {i['app']} 去广告 | {i['source']} | {i.get('desc','去广告')} | {install} | {i['url']} |")
-    lines += ["", "注：天猫、抖音、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源（天猫的 Loon 版带开关参数，自动转换暂不支持），找到后补入。"]
+    lines += ["", "注：抖音、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源，找到后补入。"]
     (root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
