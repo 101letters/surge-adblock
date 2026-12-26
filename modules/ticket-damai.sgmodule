@@ -1,0 +1,24 @@
+#!name=[票务] 大麦 去广告
+#!desc=移除开屏广告、轮播图广告和弹窗广告，移除搜索填充词和专属推荐。
+#!author=可莉🅥
+#!icon=https://hub.kelee.one/icons/app/Damai.png
+#!category=票务
+#!openUrl=https://apps.apple.com/app/id513829338
+#!tag=去广告
+#!loon_version=3.5.1(998)
+#!homepage=https://hub.kelee.one
+#!date=2026-10-02 13:57:49
+#!requirement=CORE_VERSION>=6008000
+
+[Body Rewrite]
+http-response-jq (?i:^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.damai\.wireless\.user\.my\.content\.get\/) 'delpaths([["data","banner"]])'
+http-response-jq (?i:^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.damai\.wireless\.user\.my\.content\.get\/) 'delpaths([["data","performFilmVip","userProfitList"]])'
+http-response-jq (?i:^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.damai\.wireless\.mypage\.feed\/) 'delpaths([["data","feedCard"]])'
+http-response-jq (?i:^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.damai\.mec\.aristotle\.get\/) 'delpaths([["data","data","top","keywords"]])'
+
+[Map Local]
+(?i:^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.damai\.wireless\.home\.welcome\/) data-type=base64 data="e30=" status-code=200 header="Content-Type:application/json"
+(?i:^https:\/\/acs\.m\.taobao\.com\/gw\/mtop\.damai\.mec\.popup\.get\/) data-type=base64 data="e30=" status-code=200 header="Content-Type:application/json"
+
+[MITM]
+hostname = %APPEND% acs.m.taobao.com

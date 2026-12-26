@@ -1,0 +1,9 @@
+#!name=[餐饮] 麦当劳 去广告
+#!category=餐饮
+#!desc=只移除开屏广告（2026-12-17 更新）（由 Loon 插件自动转换）
+
+[Script]
+麦当劳开屏 = type=http-response, pattern=^https?:\/\/api\d*\.mcd\.cn\/bff\/portal\/home\/splash, requires-body=1, binary-body-mode=0, timeout=10, script-path=https://raw.githubusercontent.com/xingjiu29/McDonalds/refs/heads/main/McDonalds.js
+
+[MITM]
+hostname = %APPEND% api.mcd.cn, api2.mcd.cn, api3.mcd.cn

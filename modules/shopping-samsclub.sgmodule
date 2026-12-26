@@ -1,0 +1,10 @@
+#!name=[购物] 山姆 去广告
+#!desc=拦截山姆会员商店 App 开屏请求。v1
+#!author定制化 by Lutto
+#!category=购物
+
+[Map Local]
+^https:\/\/api-sams\.walmartmobile\.cn\/api\/v1\/sams\/channel\/portal\/AdgroupData\/queryAdgroup data-type=text data="{}" status-code=200
+
+[MitM]
+hostname = %APPEND% api-sams.walmartmobile.cn
