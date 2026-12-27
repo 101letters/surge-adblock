@@ -1,0 +1,18 @@
+#!name=彩云天气 去广告
+#!category=工具
+#!desc=去开屏和各页广告，4个开关（2026-12-18 新增）（由 Loon 插件自动转换）
+#!arguments=remove_weather_assistant:true,remove_svip_cards:true,remove_popups:true,remove_map_ads:true
+#!arguments-desc=true=开启该项隐藏/精简，false=关闭恢复；改完保存生效
+
+[Rule]
+DOMAIN, ad.cyapi.cn, REJECT
+DOMAIN, abyss.cyapi.cn, REJECT
+DOMAIN, gather.colorfulclouds.net, REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN-SUFFIX,cyapi.cn)),REJECT
+AND,((PROTOCOL,QUIC),(DOMAIN-SUFFIX,caiyunapp.com)),REJECT
+
+[Script]
+彩云天气精简 = type=http-response, pattern=^https?:\/\/(?:wrapper\.cyapi\.cn\/v1\/activity|starplucker\.cyapi\.cn\/v[0-9]+\/(?:config\/cypage\/|config(?:\?|$))), requires-body=1, timeout=10, argument="remove_weather_assistant={{{remove_weather_assistant}}}&remove_svip_cards={{{remove_svip_cards}}}&remove_popups={{{remove_popups}}}&remove_map_ads={{{remove_map_ads}}}", script-path=https://raw.githubusercontent.com/guoziqiang233-byte/Loon-Plugins/main/caiyun/ColorfulCloudsPro.js?v=1.5.0
+
+[MITM]
+hostname = %APPEND% wrapper.cyapi.cn, starplucker.cyapi.cn

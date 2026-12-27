@@ -1,0 +1,18 @@
+#!name=微信公众号 去广告
+#!category=社交
+#!desc=文章内广告（信息流广告去不掉）；接口组合参考 RuCu6
+# 使用说明（微信公众号去广告）
+# 1. 装好本规则后，打开任意公众号文章，文末/文中广告应消失
+# 2. 公众号信息流广告走微信加密通道，去不掉（2026-12-26 实测）
+# 3. QX 用户还要手动加分流规则到 [filter_local]：host-suffix, wxs.qq.com, reject
+#    （Loon/Surge 已内置，不用管）
+
+[URL Rewrite]
+^https?:\/\/mp\.weixin\.qq\.com\/mp\/(cps_product_info|getappmsgad|jsmonitor|masonryfeed|relatedarticle)\? - reject-dict
+^https?:\/\/mp\.weixin\.qq\.com\/mp\/relatedsearchword - reject-dict
+
+[Rule]
+DOMAIN-SUFFIX,wxs.qq.com,REJECT
+
+[MITM]
+hostname = %APPEND% mp.weixin.qq.com

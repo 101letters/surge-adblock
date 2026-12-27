@@ -1,0 +1,9 @@
+#!name=翼支付 去广告
+#!category=银行
+#!desc=仅去开屏广告，无脚本；装后测登录/付款（2026-12-25 新增）（由 Loon 插件自动转换）
+
+[URL Rewrite]
+^https?:\/\/mapi-app\.bestpay\.com\.cn\/gapi\/appClient\/noEnc\/unionOpenAds - reject
+
+[MITM]
+hostname = %APPEND% mapi-app.bestpay.com.cn

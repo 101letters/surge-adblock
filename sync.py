@@ -44,11 +44,11 @@ def convert_loon(text, item):
             for h in m.group(2).split():
                 header_rewrites.append(f"http-request {m.group(1)} header-del {h}")
             continue
-        m = re.match(r"^(\S+)\s+reject-dict$", line)
+        m = re.match(r"^(\S+)\s+(?:-\s+)?reject-dict$", line)
         if m:
             map_local.append(f'{m.group(1)} data-type=text data="{{}}" status-code=200 header="Content-Type: application/json"')
             continue
-        m = re.match(r"^(\S+)\s+(reject|reject-200|reject-img)$", line)
+        m = re.match(r"^(\S+)\s+(?:-\s+)?(reject|reject-200|reject-img)$", line)
         if m:
             url_rewrites.append(f"{m.group(1)} - reject")
             continue
@@ -92,7 +92,7 @@ def convert_loon(text, item):
             raise ValueError("不支持的 argument 格式")
         parts.append(f"script-path={path}")
         scripts.append(f"{tag} = " + ", ".join(parts))
-    if not scripts and not url_rewrites and not map_local:
+    if not scripts and not url_rewrites and not map_local and not sections.get("rule"):
         raise ValueError("Loon 插件里没有可转换的内容")
     out = [f"#!name={item['app']} 去广告",
            f"#!category={item['category']}",
@@ -154,7 +154,7 @@ def main():
     for i in catalog:
         install = "https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/" + i["slug"] + ".sgmodule"
         lines.append(f"| {i['app']} 去广告 | {i['source']} | {i.get('desc','去广告')} | {install} | {i['url']} |")
-    lines += ["", "注：抖音、饿了么、豆瓣、雪球暂无可用的 Surge 模块来源，找到后补入。"]
+    lines += ["", "注：抖音、豆瓣、雪球暂无最新可用的 Surge 模块来源，找到后补入；饿了么由淘宝闪购模块覆盖。"]
     (root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

@@ -1,0 +1,77 @@
+#!name=车来了 去广告
+#!category=出行
+#!desc=去开屏和各页广告，无脚本，不碰公交业务/推送（2026-12-25 新增）（由 Loon 插件自动转换）
+
+[Rule]
+DOMAIN,ad.chelaile.net.cn,REJECT
+DOMAIN,atrace.chelaile.net.cn,REJECT
+DOMAIN,logs.chelaile.net.cn,REJECT
+DOMAIN-SUFFIX,smartimg.chelaile.net.cn,REJECT
+DOMAIN-SUFFIX,yg84.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao1.com,REJECT
+DOMAIN-SUFFIX,pangolin-sdk-toutiao-b.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,ctobsnssdk.com,REJECT
+DOMAIN,lf-cdn-tos.bytescm.com,REJECT
+DOMAIN,webcast-open.douyin.com,REJECT
+DOMAIN,mssdk.volces.com,REJECT
+DOMAIN,apmplus.volces.com,REJECT
+DOMAIN,vod-license-m.volccdn.com,REJECT
+DOMAIN,mi.gdt.qq.com,REJECT
+DOMAIN,win.gdt.qq.com,REJECT
+DOMAIN,v2mi.gdt.qq.com,REJECT
+DOMAIN,c3.gdt.qq.com,REJECT
+DOMAIN,v.gdt.qq.com,REJECT
+DOMAIN,t.gdt.qq.com,REJECT
+DOMAIN,v3.gdt.qq.com,REJECT
+DOMAIN,sdk.e.qq.com,REJECT
+DOMAIN,sdkquic.e.qq.com,REJECT
+DOMAIN,tdid.m.qq.com,REJECT
+DOMAIN,pgdt.ugdtimg.com,REJECT
+DOMAIN,adsmind.ugdtimg.com,REJECT
+DOMAIN,qzs.gdtimg.com,REJECT
+DOMAIN,tencent-ssp.66mobi.com,REJECT
+DOMAIN-SUFFIX,mobads.baidu.com,REJECT
+DOMAIN,mobads-logs.baidu.com,REJECT
+DOMAIN-SUFFIX,pos.baidu.com,REJECT
+DOMAIN-SUFFIX,sofire.baidu.com,REJECT
+DOMAIN,nadvideo2.baidu.com,REJECT
+DOMAIN,feed-image.baidu.com,REJECT
+DOMAIN-SUFFIX,jomoxc.com,REJECT
+DOMAIN-SUFFIX,1rtb.com,REJECT
+DOMAIN,rtb.julang.taobao.com,REJECT
+DOMAIN,qh-material.taobao.com,REJECT
+DOMAIN,gungnir.xiaojukeji.com,REJECT
+DOMAIN,orzonera.yingt.fun,REJECT
+DOMAIN,ali-stats.jpush.cn,REJECT
+DOMAIN,gd-stats.jpush.cn,REJECT
+
+[URL Rewrite]
+^https?:\/\/(api|cdn\.api)\.chelaile\.net\.cn\/goocity\/flowPos\/home(?:\?.*|$) - reject
+^https?:\/\/(api|cdn\.api)\.chelaile\.net\.cn\/goocity\/flowPos\/listByPos(?:\?.*|$) - reject
+^https?:\/\/(api|cdn\.api)\.chelaileapp\.cn\/goocity\/flowPos\/home(?:\?.*|$) - reject
+^https?:\/\/(api|cdn\.api)\.chelaileapp\.cn\/goocity\/flowPos\/listByPos(?:\?.*|$) - reject
+^https?:\/\/(api|cdn\.api)\.chelaile\.net\.cn\/adpub\/sdk\/adConfig(?:\?.*|$) - reject
+^https?:\/\/(api|cdn\.api)\.chelaileapp\.cn\/adpub\/sdk\/adConfig(?:\?.*|$) - reject
+^https?:\/\/(api|cdn\.api)\.chelaileapp\.cn\/encourage\/activity\/control(?:\?.*|$) - reject
+^https?:\/\/(api|cdn\.api)\.chelaile\.net\.cn\/encourage\/activity\/control(?:\?.*|$) - reject
+^https?:\/\/(api|cdn\.api)\.chelaile\.net\.cn\/adpub\/.* - reject
+^https?:\/\/(api|cdn\.api)\.chelaileapp\.cn\/adpub\/.* - reject
+^https?:\/\/(api|cdn\.api)\.chelaile(?:app)?(?:\.net)?\.cn\/DataAnalysisInfo\/.* - reject
+^https?:\/\/web\.chelaile\.net\.cn\/api\/operative_position\/infoflow - reject
+^https?:\/\/web\.chelaile\.net\.cn\/api\/adpub\/ad - reject
+^https?:\/\/pic1\.chelaile\.net\.cn\/adv\/.* - reject
+^https?:\/\/image3\.chelaile\.net\.cn\/qb5ZXXzk\.png.* - reject
+^https?:\/\/[^\/]*chelaileapp\.cn\/goocity\/advert\/.* - reject
+^https?:\/\/[^\/]*chelaileapp\.cn\/feserver\/vip-page\/images\/.* - reject
+^https?:\/\/[^\/]*chelaile\.net\.cn\/goocity\/advert\/.* - reject
+^https?:\/\/[^\/]*chelaile\.net\.cn\/feserver\/vip-page\/images\/.* - reject
+^https?:\/\/quanyi\.yh-jiudian\.com\/activity8\/.* - reject
+^https?:\/\/land\.yg84\.com\/jdl\/.* - reject
+^https?:\/\/api-access\.pangolin-sdk-toutiao(?:1)?\.com\/api\/ad\/union\/sdk\/.* - reject
+^https?:\/\/adx\.yg84\.com\/sdk\/ad\/.* - reject
+^https?:\/\/mobads\.baidu\.com\/.* - reject
+
+[MITM]
+hostname = %APPEND% api.chelaile.net.cn, cdn.api.chelaile.net.cn, cdn.api.chelaileapp.cn, cdn.*.chelaileapp.cn, web.chelaile.net.cn, pic1.chelaile.net.cn, image3.chelaile.net.cn, quanyi.yh-jiudian.com

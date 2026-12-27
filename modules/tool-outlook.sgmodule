@@ -1,0 +1,15 @@
+#!name=Outlook 去广告
+#!desc=纯分流规则拦截 iOS 版 Microsoft Outlook 原生广告及广告归因域名，无需开启 MITM，不影响正常邮件收发与账号同步。
+#!category=工具
+#!system=ios
+
+[Rule]
+# Xandr / AppNexus SSP（覆盖 msft-ssp.adnxs.com、msft-ssp-apac.adnxs.com、acdn.adnxs.com、mediation.adnxs.com、*-ib.adnxs.com 等）
+DOMAIN-SUFFIX,adnxs.com,REJECT
+# Microsoft / Bing 广告 SDK
+DOMAIN,adsdk.bing.net,REJECT
+# Microsoft 移动端兜底广告域名
+DOMAIN,mobileads.microsoft.com,REJECT
+DOMAIN,outlookads.live.com,REJECT
+# Singular 广告归因追踪 SDK
+DOMAIN,skan.singular.net,REJECT

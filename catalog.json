@@ -304,9 +304,9 @@
   {
     "category": "出行",
     "app": "百度地图",
-    "source": "yisaings",
-    "url": "https://raw.githubusercontent.com/yisaings/surge/main/baidumap/baidumap.sgmodule",
-    "desc": "去开屏和精简",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/BaiduMap/refs/heads/main/BaiduMap.sgmodule",
+    "desc": "去开屏、首页广告与精简，带开关（2026-12-27 更新，最新）",
     "slug": "travel-baidu-map"
   },
   {
@@ -320,9 +320,9 @@
   {
     "category": "工具",
     "app": "菜鸟",
-    "source": "Kelee转换",
-    "url": "https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E8%8F%9C%E9%B8%9F%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
-    "desc": "去开屏和各页广告",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/Cainiao/refs/heads/main/Cainiao.sgmodule",
+    "desc": "去开屏和各页广告，带开关（2026-12-27 更新，最新；脚本较多，寄件/驿站请实测）",
     "slug": "tool-cainiao"
   },
   {
@@ -600,5 +600,130 @@
     "url": "https://raw.githubusercontent.com/yisaings/surge/refs/heads/main/yuchangxing/yuchangxing.sgmodule",
     "desc": "渝畅行精简去广告",
     "slug": "travel-yuchangxing"
+  },
+  {
+    "category": "购物",
+    "app": "阿里巴巴",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/1688/refs/heads/main/1688.sgmodule",
+    "desc": "去开屏、首页广告与弹窗，带开关（2026-12-25 新增）",
+    "slug": "shopping-1688"
+  },
+  {
+    "category": "购物",
+    "app": "大润发优鲜",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/RT-MART/refs/heads/main/RT-MART.sgmodule",
+    "desc": "去开屏、首页广告与弹窗，3个开关（2026-12-25 新增）",
+    "slug": "shopping-rtmart"
+  },
+  {
+    "category": "酒店",
+    "app": "首旅如家",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/BTG-Homeinns/refs/heads/main/BTG-Homeinns.sgmodule",
+    "desc": "去开屏、首页广告与弹窗，带开关；需重装冷启动（2026-12-25 新增）",
+    "slug": "hotel-homeinns"
+  },
+  {
+    "category": "餐饮",
+    "app": "小蚕霸王餐",
+    "source": "Hey",
+    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xiaocan/XiaocanPure.sgmodule",
+    "desc": "去开屏和各页广告，参数可留红包入口；看视频领奖励会失效（2026-12-26 新增）",
+    "slug": "dining-xiaocan"
+  },
+  {
+    "category": "社交",
+    "app": "虎扑",
+    "source": "Masamisuki",
+    "url": "https://raw.githubusercontent.com/Masamisuki/Tool/refs/heads/main/Sgmodule/%E8%99%8E%E6%89%91%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule",
+    "desc": "去开屏、信息流广告，纯重写无脚本（2026-12-22 版）",
+    "slug": "social-hupu"
+  },
+  {
+    "category": "视频",
+    "app": "斗鱼",
+    "source": "nekosayax",
+    "url": "https://codeberg.org/nekosayax/neko.hub/raw/branch/modules/Surge/Douyu.AdBlock.sgmodule",
+    "desc": "去开屏、信息流广告，4个开关默认关，屏蔽P2P（2026-12-18 新增）",
+    "slug": "video-douyu"
+  },
+  {
+    "category": "工具",
+    "app": "公考雷达",
+    "source": "Hey",
+    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Gongkaoleida/GongkaoleidaPure.sgmodule",
+    "desc": "去开屏和各页广告，MITM仅1主机（2026-12-26 新增）",
+    "slug": "tool-gongkaoleida"
+  },
+  {
+    "category": "银行",
+    "app": "翼支付",
+    "source": "chaoscard（Loon 转换）",
+    "url": "https://raw.githubusercontent.com/chaoscard/proxyrules/master/BestPay.lpx",
+    "desc": "仅去开屏广告，无脚本；装后测登录/付款（2026-12-25 新增）",
+    "slug": "bank-bestpay",
+    "format": "loon"
+  },
+  {
+    "category": "银行",
+    "app": "邮储银行",
+    "source": "chaoscard（Loon 转换）",
+    "url": "https://raw.githubusercontent.com/chaoscard/proxyrules/master/PSBC.lpx",
+    "desc": "仅去开屏广告，无脚本；装后测登录/转账（2026-12-25 新增）",
+    "slug": "bank-psbc",
+    "format": "loon"
+  },
+  {
+    "category": "工具",
+    "app": "Outlook",
+    "source": "AmPlace",
+    "url": "https://raw.githubusercontent.com/AmPlace/Outlook-Remove-Ads-iOS/main/Surge/Outlook_Remove_Ads.sgmodule",
+    "desc": "纯规则去广告，无MITM无脚本（2026-12-22 新增）",
+    "slug": "tool-outlook"
+  },
+  {
+    "category": "出行",
+    "app": "车来了",
+    "source": "Baicaioo1（Loon 转换）",
+    "url": "https://raw.githubusercontent.com/Baicaioo1/Loon-Plugins/main/plugins/CheLaiLe_Remove_Ads.lpx",
+    "desc": "去开屏和各页广告，无脚本，不碰公交业务/推送（2026-12-25 新增）",
+    "slug": "travel-chelaile",
+    "format": "loon"
+  },
+  {
+    "category": "工具",
+    "app": "彩云天气",
+    "source": "guoziqiang233-byte（Loon 转换）",
+    "url": "https://raw.githubusercontent.com/guoziqiang233-byte/Loon-Plugins/main/caiyun/ColorfulCloudsPro.lpx",
+    "desc": "去开屏和各页广告，4个开关（2026-12-18 新增）",
+    "slug": "tool-colorfulclouds",
+    "format": "loon"
+  },
+  {
+    "category": "视频",
+    "app": "红果短剧",
+    "source": "chasezhang1999（Loon 转换）",
+    "url": "https://raw.githubusercontent.com/chasezhang1999/loon-plugins/main/plugins/hongguo-adblock.lpx",
+    "desc": "纯规则去广告，无MITM无脚本；激励视频会失效（2026-12-01 新增）",
+    "slug": "video-hongguo",
+    "format": "loon"
+  },
+  {
+    "category": "社交",
+    "app": "微信公众号",
+    "source": "zhangxuanyu2019",
+    "url": "https://raw.githubusercontent.com/zhangxuanyu2019/adblock-all/main/WechatClean.sgmodule",
+    "desc": "去公众号文章内广告，信息流广告去不掉（2026-12-26 实测）",
+    "slug": "social-wechat-official"
+  },
+  {
+    "category": "工具",
+    "app": "Keep",
+    "source": "Maasea",
+    "url": "https://raw.githubusercontent.com/Maasea/sgmodule/master/KeepAds.sgmodule",
+    "desc": "去开屏和各页广告（2026-12-21 仓库更新）",
+    "slug": "tool-keep"
   }
 ]
