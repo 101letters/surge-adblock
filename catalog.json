@@ -122,9 +122,9 @@
   {
     "category": "出行",
     "app": "高德地图",
-    "source": "yisaings",
-    "url": "https://raw.githubusercontent.com/yisaings/surge/main/gaode/gaode.sgmodule",
-    "desc": "去开屏、首页广告与精简（2026-11 更新，最新）",
+    "source": "Hey",
+    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Amap/AmapPure.sgmodule",
+    "desc": "去开屏、首页与路线页推广，适配高德 17.06.0（2026-12-26 更新，最新）",
     "slug": "travel-amap"
   },
   {
@@ -632,6 +632,14 @@
     "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xiaocan/XiaocanPure.sgmodule",
     "desc": "去开屏和各页广告，参数可留红包入口；看视频领奖励会失效（2026-12-26 新增）",
     "slug": "dining-xiaocan"
+  },
+  {
+    "category": "餐饮",
+    "app": "汉堡王",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/BurgerKing/main/BurgerKing.sgmodule",
+    "desc": "去弹窗、轮播与点餐/订单/支付页广告（2026-12-27 新增）",
+    "slug": "dining-burgerking"
   },
   {
     "category": "社交",
