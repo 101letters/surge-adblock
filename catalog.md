@@ -3,7 +3,7 @@
 | Surge 显示名称 | 来源 | 功能 | 安装链接（本仓库） | 上游链接 |
 |---|---|---|---|---|
 | 淘宝 去广告 | 杏九 | 去开屏、首页及各页广告与营销弹窗，带开关可保留需要的入口 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/shopping-taobao.sgmodule | https://raw.githubusercontent.com/xingjiu29/Taobao/main/Taobao.sgmodule |
-| 京东 去广告 | Forest | 去开屏、首页及各页广告（2026-12-19 更新，四源中最新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/shopping-jd.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/JingdongAds.sgmodule |
+| 京东 去广告 | Hey | 去开屏、首页及各页广告，开关在 App 内「设置→去广告设置」（2026-12-29 v23，最新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/shopping-jd.sgmodule | https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule |
 | 拼多多 去广告 | Forest | 去开屏、弹窗和首页广告 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/shopping-pinduoduo.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/PinduoduoNative.sgmodule |
 | 闲鱼 去广告 | Hey | 去开屏、全局弹窗、信息流广告及 AI 入口，应用内有去广告设置（2026-12-19 更新，最新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/shopping-xianyu.sgmodule | https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/Xianyu/XianyuPure.sgmodule |
 | 美团 去广告 | Forest | 去开屏和各页广告、弹窗 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/shopping-meituan.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/MeituanAds.sgmodule |
@@ -23,7 +23,7 @@
 | 优酷 去广告 | 杏九 | 去开屏和各页广告，带开关 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/video-youku.sgmodule | https://raw.githubusercontent.com/xingjiu29/Youku/main/Youku.sgmodule |
 | 微博 去广告 | Hey | 去开屏、信息流广告和红包弹窗，应用内有去广告设置 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/social-weibo.sgmodule | https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/WeiboPure.sgmodule |
 | 小红书 去广告 | Forest | 去开屏、信息流广告与弹窗 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/social-xiaohongshu.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/XHS.sgmodule |
-| 贴吧 去广告 | nekosayax | 去开屏、信息流广告，精简界面 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/social-tieba.sgmodule | https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule |
+| 贴吧 去广告 | nekosayax | 去开屏、信息流广告，精简界面；含抓取签到参数/每日自动签到开关，默认开可关（2026-12-28 更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/social-tieba.sgmodule | https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule |
 | 知乎 去广告 | 杏九 | 去开屏、信息流广告与弹窗，带开关 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/news-zhihu.sgmodule | https://raw.githubusercontent.com/xingjiu29/Zhihu/main/Zhihu.sgmodule |
 | 猫眼 去广告 | 杏九 | 去开屏、首页广告与弹窗，带开关 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/news-maoyan.sgmodule | https://raw.githubusercontent.com/xingjiu29/Maoyan/main/Maoyan.sgmodule |
 | 农业银行 去广告 | Forest | 仅过滤开屏/全屏广告图片，保留正常业务图片 | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/bank-abc.sgmodule | https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/ABCSplash.sgmodule |
@@ -91,7 +91,8 @@
 | 彩云天气 去广告 | guoziqiang233-byte（Loon 转换） | 去开屏和各页广告，4个开关（2026-12-18 新增） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-colorfulclouds.sgmodule | https://raw.githubusercontent.com/guoziqiang233-byte/Loon-Plugins/main/caiyun/ColorfulCloudsPro.lpx |
 | 红果短剧 去广告 | chasezhang1999（Loon 转换） | 纯规则去广告，无MITM无脚本；激励视频会失效（2026-12-01 新增） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/video-hongguo.sgmodule | https://raw.githubusercontent.com/chasezhang1999/loon-plugins/main/plugins/hongguo-adblock.lpx |
 | 微信公众号 去广告 | zhangxuanyu2019 | 去公众号文章内广告，信息流广告去不掉（2026-12-26 实测） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/social-wechat-official.sgmodule | https://raw.githubusercontent.com/zhangxuanyu2019/adblock-all/main/WechatClean.sgmodule |
-| 豆瓣 去广告 | Thelongdarkorg | 仅去开屏广告，纯本地规则无脚本（2026-09-18 版） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/social-douban.sgmodule | https://raw.githubusercontent.com/Thelongdarkorg/loon-plugins/main/douban_splash_ad_block.plugin |
 | Keep 去广告 | Maasea | 去开屏和各页广告（2026-12-21 仓库更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-keep.sgmodule | https://raw.githubusercontent.com/Maasea/sgmodule/master/KeepAds.sgmodule |
+| 美团外卖 去广告 | 杏九 | 去开屏、首页弹窗/信息流广告与各页推广，7个开关（2026-12-28 新增） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-meituan-waimai.sgmodule | https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.sgmodule |
+| 霸王茶姬 去广告 | 杏九 | 去开屏/弹窗/首页轮播与点单页横幅；适配微信/支付宝小程序与 HK/海外版，不推荐大陆 App 使用（2026-12-28 新增） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-chagee.sgmodule | https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.sgmodule |
 
-注：抖音、雪球暂无最新可用的 Surge 模块来源，找到后补入；饿了么由淘宝闪购模块覆盖。
+注：抖音、豆瓣、雪球暂无最新可用的 Surge 模块来源，找到后补入；饿了么由淘宝闪购模块覆盖。

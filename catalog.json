@@ -10,9 +10,9 @@
   {
     "category": "购物",
     "app": "京东",
-    "source": "Forest",
-    "url": "https://raw.githubusercontent.com/ForestofTime/Surge/main/Module/JingdongAds.sgmodule",
-    "desc": "去开屏、首页及各页广告（2026-12-19 更新，四源中最新）",
+    "source": "Hey",
+    "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/JDPure.sgmodule",
+    "desc": "去开屏、首页及各页广告，开关在 App 内「设置→去广告设置」（2026-12-29 v23，最新）",
     "slug": "shopping-jd"
   },
   {
@@ -172,7 +172,7 @@
     "app": "贴吧",
     "source": "nekosayax",
     "url": "https://raw.githubusercontent.com/nekosayax/TiebaLite/main/Tieba.Lite.sgmodule",
-    "desc": "去开屏、信息流广告，精简界面",
+    "desc": "去开屏、信息流广告，精简界面；含抓取签到参数/每日自动签到开关，默认开可关（2026-12-28 更新）",
     "slug": "social-tieba"
   },
   {
@@ -727,20 +727,27 @@
     "slug": "social-wechat-official"
   },
   {
-    "category": "社交",
-    "app": "豆瓣",
-    "source": "Thelongdarkorg",
-    "url": "https://raw.githubusercontent.com/Thelongdarkorg/loon-plugins/main/douban_splash_ad_block.plugin",
-    "desc": "仅去开屏广告，纯本地规则无脚本（2026-09-18 版）",
-    "slug": "social-douban",
-    "format": "loon"
-  },
-  {
     "category": "工具",
     "app": "Keep",
     "source": "Maasea",
     "url": "https://raw.githubusercontent.com/Maasea/sgmodule/master/KeepAds.sgmodule",
     "desc": "去开屏和各页广告（2026-12-21 仓库更新）",
     "slug": "tool-keep"
+  },
+  {
+    "category": "餐饮",
+    "app": "美团外卖",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.sgmodule",
+    "desc": "去开屏、首页弹窗/信息流广告与各页推广，7个开关（2026-12-28 新增）",
+    "slug": "dining-meituan-waimai"
+  },
+  {
+    "category": "餐饮",
+    "app": "霸王茶姬",
+    "source": "杏九",
+    "url": "https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.sgmodule",
+    "desc": "去开屏/弹窗/首页轮播与点单页横幅；适配微信/支付宝小程序与 HK/海外版，不推荐大陆 App 使用（2026-12-28 新增）",
+    "slug": "dining-chagee"
   }
 ]
