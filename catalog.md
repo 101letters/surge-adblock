@@ -91,8 +91,9 @@
 | 彩云天气 去广告 | guoziqiang233-byte（Loon 转换） | 去开屏和各页广告，4个开关（2026-12-18 新增） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-colorfulclouds.sgmodule | https://raw.githubusercontent.com/guoziqiang233-byte/Loon-Plugins/main/caiyun/ColorfulCloudsPro.lpx |
 | 红果短剧 去广告 | chasezhang1999（Loon 转换） | 纯规则去广告，无MITM无脚本；激励视频会失效（2026-12-01 新增） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/video-hongguo.sgmodule | https://raw.githubusercontent.com/chasezhang1999/loon-plugins/main/plugins/hongguo-adblock.lpx |
 | 微信公众号 去广告 | zhangxuanyu2019 | 去公众号文章内广告，信息流广告去不掉（2026-12-26 实测） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/social-wechat-official.sgmodule | https://raw.githubusercontent.com/zhangxuanyu2019/adblock-all/main/WechatClean.sgmodule |
+| 豆瓣 去广告 | Thelongdarkorg | 仅去开屏广告，纯本地规则无脚本（2026-09-18 版） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/social-douban.sgmodule | https://raw.githubusercontent.com/Thelongdarkorg/loon-plugins/main/douban_splash_ad_block.plugin |
 | Keep 去广告 | Maasea | 去开屏和各页广告（2026-12-21 仓库更新） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/tool-keep.sgmodule | https://raw.githubusercontent.com/Maasea/sgmodule/master/KeepAds.sgmodule |
 | 美团外卖 去广告 | 杏九 | 去开屏、首页弹窗/信息流广告与各页推广，7个开关（2026-12-28 新增） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-meituan-waimai.sgmodule | https://raw.githubusercontent.com/xingjiu29/Meituan-Waimai/main/Meituan%20Waimai.sgmodule |
 | 霸王茶姬 去广告 | 杏九 | 去开屏/弹窗/首页轮播与点单页横幅；适配微信/支付宝小程序与 HK/海外版，不推荐大陆 App 使用（2026-12-28 新增） | https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/dining-chagee.sgmodule | https://raw.githubusercontent.com/xingjiu29/CHAGEE/main/CHAGEE.sgmodule |
 
-注：抖音、豆瓣、雪球暂无最新可用的 Surge 模块来源，找到后补入；饿了么由淘宝闪购模块覆盖。
+注：抖音、雪球暂无最新可用的 Surge 模块来源，找到后补入；饿了么由淘宝闪购模块覆盖。
