@@ -1,0 +1,19 @@
+#!name=豆瓣 去广告
+#!category=社交
+#!desc=仅去开屏广告，纯本地规则无脚本（2026-09-18 版）（由 Loon 插件自动转换）
+
+[Rule]
+AND,((DOMAIN,api.douban.com),(PROTOCOL,QUIC)),REJECT
+AND,((DOMAIN,frodo.douban.com),(PROTOCOL,QUIC)),REJECT
+
+[URL Rewrite]
+^https?:\/\/img\d+\.doubanio\.com\/view\/dale-online\/dale_ad\/ - reject
+
+[Map Local]
+^https?:\/\/api\.douban\.com\/v\d+\/app_ads data-type=text data="{}" status-code=200 header="Content-Type: application/json"
+^https?:\/\/api\.douban\.com\/.*\/ad\/ data-type=text data="{}" status-code=200 header="Content-Type: application/json"
+^https?:\/\/storage\.360buyimg\.com\/material-video\/video\/[a-f0-9]{32}\.mp4$ data-type=text data="{}" status-code=200 header="Content-Type: application/json"
+^https?:\/\/img\d+\.360buyimg\.com\/pop\/jfs\/t\d+\/\d+\/\d+\/\d+\/\d+\/[A-Za-z0-9]{10,40}\/[A-Za-z0-9]{10,40}\.jpg$ data-type=text data="{}" status-code=200 header="Content-Type: application/json"
+
+[MITM]
+hostname = %APPEND% api.douban.com, frodo.douban.com, img1.doubanio.com, img2.doubanio.com, img3.doubanio.com, img9.doubanio.com, *.360buyimg.com

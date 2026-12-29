@@ -154,7 +154,7 @@ def main():
     for i in catalog:
         install = "https://raw.githubusercontent.com/101letters/surge-adblock/main/modules/" + i["slug"] + ".sgmodule"
         lines.append(f"| {i['app']} 去广告 | {i['source']} | {i.get('desc','去广告')} | {install} | {i['url']} |")
-    lines += ["", "注：抖音、豆瓣、雪球暂无最新可用的 Surge 模块来源，找到后补入；饿了么由淘宝闪购模块覆盖。"]
+    lines += ["", "注：抖音、雪球暂无最新可用的 Surge 模块来源，找到后补入；饿了么由淘宝闪购模块覆盖。"]
     (root / "catalog.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

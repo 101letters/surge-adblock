@@ -727,6 +727,15 @@
     "slug": "social-wechat-official"
   },
   {
+    "category": "社交",
+    "app": "豆瓣",
+    "source": "Thelongdarkorg",
+    "url": "https://raw.githubusercontent.com/Thelongdarkorg/loon-plugins/main/douban_splash_ad_block.plugin",
+    "desc": "仅去开屏广告，纯本地规则无脚本（2026-09-18 版）",
+    "slug": "social-douban",
+    "format": "loon"
+  },
+  {
     "category": "工具",
     "app": "Keep",
     "source": "Maasea",
